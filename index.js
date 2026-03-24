@@ -33,7 +33,7 @@ const students = [
     }
 
     // calculates the overall average of all students
-    calculateAverage(students);
+    calculateAverage();
   }
   function calculateTotalScore(student){
    
@@ -58,7 +58,7 @@ const students = [
 }
 
 //calculates the average overall of all students perfomance
-function calculateAverage(student){
+function calculateAverage(){
     let average = totalScore/students.length
     report += "\nAverage Score: " + average + "\n";
   report += "Passed: " + passedStudents.join(", ") + "\n";
